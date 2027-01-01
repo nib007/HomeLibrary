@@ -2,7 +2,7 @@
 
 ### Your books. Your shelves. Your reading history.
 
-A personal, cloud-based home library management system built for organizing physical books, tracking reading experiences, and finding exactly where every book is stored.
+A  personal, cloud-based home library management system built for organizing physical books, tracking reading experiences, and finding exactly where every book is stored.
 
 HomeLibrary is designed for families who share a book collection but want to maintain individual ownership, ratings, and reviews.
 
